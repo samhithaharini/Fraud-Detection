@@ -1,5 +1,5 @@
 ## **Bank Transaction Fraud Detection using Decision Tree**
----
+
 A Machine Learning project that detects fraudulent bank transactions using Decision Tree Classification. This end-to-end solution includes EDA, model training, evaluation, and a Flask web application for real-time fraud prediction.
 
 ---
@@ -7,6 +7,7 @@ A Machine Learning project that detects fraudulent bank transactions using Decis
 **Project Overview**
 
 Financial fraud is one of the biggest security challenges faced by banks today.
+
 This project uses a Decision Tree Classifier to classify transactions as:
 
 1.Fraudulent
@@ -20,12 +21,19 @@ The model is trained using a custom bank transactions dataset.
 **Features**
 
 ✔️ Data preprocessing & cleaning
+
 ✔️ Exploratory Data Analysis (EDA)
+
 ✔️ Visualization graphs
+
 ✔️ Decision Tree model training
+
 ✔️ Model evaluation
+
 ✔️ Model saving (bank_fraud_model.pkl)
+
 ✔️ Flask frontend (app.py)
+
 ✔️ Real-time prediction UI
 
 ---
@@ -88,6 +96,10 @@ Scikit-Learn
 
 Matplotlib / Seaborn
 
-▶️ How to Run
+---
+
+**How to Run**
+
 pip install -r requirements.txt
+
 python app.py
